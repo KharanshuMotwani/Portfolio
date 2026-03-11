@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kharanshu Motwani | Portfolio</title>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Inter (Primary Sans-Serif), Playfair Display (Accent Italic Serif), & Space Mono (Monospace) -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Playfair+Display:ital,wght@1,400;1,700&family=Space+Mono&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+  <!-- Grain overlay -->
+  <div class="grain-overlay"></div>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor" id="cursor"></div>
+
+  <!-- Navigation -->
+  <nav class="nav-bar">
+    <ul class="nav-links">
+      <li><a class="hoverable" href="#work">Work</a></li>
+      <li><a class="hoverable" href="#about">About</a></li>
+      <li><a class="hoverable" href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="mesh-gradient"></div>
+      <div class="blur-silhouette"></div>
+    </div>
+
+    <div class="hero-content">
+      <h1 class="main-title hoverable">KHARANSHU MOTWANI</h1>
+      <p class="sub-headline">Defying the weight of traditional design</p>
+    </div>
+
+    <div class="portfolio-tag">
+      Portfolio
+    </div>
+    <!-- Footer Data -->
+    <footer class="footer-data">
+      <div class="footer-col">Available for Work</div>
+      <div class="footer-col">Digital Experience</div>
+      <div class="footer-col">Based in Orbit</div>
+      <div class="footer-col" id="live-time">00:00:00</div>
+    </footer>
+  </section>
+
+  <!-- Intro Section -->
+  <section class="intro">
+    <p class="intro-paragraph">
+      We exist at the intersection of <span class="empathy">emotion</span> and <span class="empathy">logic</span>,
+      crafting digital experiences that transcend the ordinary. Every project is an exploration into
+      the <span class="empathy">unknown</span>, solving complex problems with
+      <span class="empathy">creative</span> intuition.
+    </p>
+    <button class="pill-btn hoverable"><span class="dot"></span>Explore</button>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="work" class="projects">
+    <h2 class="section-title">Selected <span class="empathy">Work</span></h2>
+    <div class="project-grid">
+      <a href="https://porsche-aura-digital-atelier-mx9rawltx.vercel.app" target="_blank" rel="noopener noreferrer"
+        class="project-card hoverable">
+        <div class="project-image">
+          <img src="/porsche-project.png" alt="Porsche 911 Carrera Digital Atelier Preview" />
+        </div>
+        <div class="project-info">
+          <h3>Porsche 911 Carrera</h3>
+          <p>Digital Experience & Interface</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="contact-bg">
+      <div class="contact-mesh"></div>
+
+      <!-- Marquee Overlay -->
+      <div class="marquee-container">
+        <div class="marquee-content">
+          <span>Get in touch &mdash; Antigravity &mdash; Available Now &mdash; </span>
+          <span>Get in touch &mdash; Antigravity &mdash; Available Now &mdash; </span>
+          <span>Get in touch &mdash; Antigravity &mdash; Available Now &mdash; </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-content">
+      <h2 class="contact-headline">Let's Talk</h2>
+      <div class="contact-links">
+        <a href="mailto:kharanshumotwani7@gmail.com" class="contact-link hoverable email-link">
+          <div class="magnetic-container reveal-container">
+            <span class="reveal-label">EMAIL ME</span>
+            <span class="reveal-text">kharanshumotwani7@gmail.com</span>
+          </div>
+        </a>
+        <a href="tel:+917020318838" class="contact-link hoverable phone-link">
+          <div class="magnetic-container reveal-container">
+            <span class="reveal-label">CONTACT NUMBER</span>
+            <span class="reveal-text">+91 7020318838</span>
+          </div>
+        </a>
+        <a href="https://www.linkedin.com/in/kharanshu-motwani-7aa95a35b/" target="_blank" rel="noopener noreferrer"
+          class="contact-link hoverable linkedin-link">
+          <div class="magnetic-container reveal-container">
+            <span class="reveal-label">LINKEDIN</span>
+            <span class="reveal-text">@kharanshu-motwani</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GSAP for Animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>
