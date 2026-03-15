@@ -32,12 +32,84 @@ setInterval(updateTime, 1000);
 updateTime();
 
 // ----------------------------------------------------
-// Contact Section Logic
+// GSAP Animations (Hero, Scroll Reveals, Contact)
 // ----------------------------------------------------
-
-// 1. GSAP Scroll Animations
 gsap.registerPlugin(ScrollTrigger);
 
+// 1. Page Load Animations (Hero)
+const heroTl = gsap.timeline();
+
+heroTl.from('.nav-bar', {
+  y: -20,
+  opacity: 0,
+  duration: 1,
+  ease: 'power3.out',
+  delay: 0.2
+})
+.from('.main-title', {
+  y: 50,
+  opacity: 0,
+  duration: 1.2,
+  ease: 'power4.out',
+  clearProps: 'transform' // Clear inline transform so hover effect works
+}, "-=0.6")
+.from('.sub-headline', {
+  y: 20,
+  opacity: 0,
+  duration: 0.8,
+  ease: 'power3.out',
+}, "-=0.8")
+.from('.portfolio-tag, .footer-data', {
+  opacity: 0,
+  duration: 1,
+  ease: 'power2.out',
+}, "-=0.4");
+
+// 2. Intro Section Scroll Reveal
+const introTl = gsap.timeline({
+  scrollTrigger: {
+    trigger: '#about',
+    start: 'top 75%',
+  }
+});
+
+introTl.from('.intro-paragraph', {
+  y: 50,
+  opacity: 0,
+  duration: 1,
+  ease: 'power3.out'
+})
+.from('.intro .pill-btn', {
+  y: 20,
+  opacity: 0,
+  duration: 0.8,
+  ease: 'power3.out'
+}, "-=0.6");
+
+// 3. Projects Section Scroll Reveal
+const projectsTl = gsap.timeline({
+  scrollTrigger: {
+    trigger: '#work',
+    start: 'top 75%',
+  }
+});
+
+projectsTl.from('.section-title', {
+  y: 40,
+  opacity: 0,
+  duration: 1,
+  ease: 'power3.out'
+})
+.from('.project-card', {
+  y: 60,
+  opacity: 0,
+  duration: 0.8,
+  stagger: 0.2,
+  ease: 'power3.out',
+  clearProps: 'transform'
+}, "-=0.6");
+
+// 4. Contact Section Scroll Animation
 const contactTl = gsap.timeline({
   scrollTrigger: {
     trigger: '#contact',
@@ -91,3 +163,11 @@ contactLinks.forEach(link => {
     contactSection.classList.remove('hover-active');
   });
 });
+
+// 3. Explore Button Logic
+const exploreBtn = document.querySelector('.pill-btn');
+if (exploreBtn) {
+  exploreBtn.addEventListener('click', () => {
+    document.getElementById('work').scrollIntoView({ behavior: 'smooth' });
+  });
+}
